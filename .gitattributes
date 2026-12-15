@@ -1,0 +1,12 @@
+# Quebras de linha em LF no repositório e na cópia de trabalho,
+# em qualquer sistema.
+* text=auto eol=lf
+
+# Binários: nunca converter.
+*.webp binary
+*.jpg  binary
+*.png  binary
+*.svg  text eol=lf
+*.woff binary
+*.woff2 binary
+*.zip  binary
